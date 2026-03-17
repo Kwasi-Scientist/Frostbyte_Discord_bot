@@ -1,0 +1,2 @@
+[console_scripts]
+iceberg = app.cli.main:main

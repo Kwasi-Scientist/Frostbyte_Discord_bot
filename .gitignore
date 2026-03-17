@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+postgres_data/
+airflow_pg_data/
+airflow_home/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
